@@ -360,8 +360,8 @@ pre code { overflow-wrap:normal; } :target { scroll-margin-top:1rem; }
 .edge.highlight { background:var(--accent); }
 .edge::after { content:""; position:absolute; top:0; left:62%; width:.3rem; height:.3rem; border-right:1px solid var(--border); border-top:1px solid var(--border); transform:translateY(-50%) rotate(45deg); }
 .edge.highlight::after { border-color:var(--accent); }
-.graph-node { position:absolute; z-index:1; transform:translate(-50%,-50%); }
-.graph-node button { max-width:9rem; overflow-wrap:anywhere; padding:.45rem .7rem; color:var(--text); font:inherit; font-size:.85rem; background:color-mix(in srgb,var(--node-color,var(--bg)) 15%,var(--bg)); border:1px solid color-mix(in srgb,var(--node-color,var(--border)) 38%,var(--border)); border-radius:.45rem; cursor:pointer; }
+.graph-node { position:absolute; z-index:1; width:max-content; max-width:9rem; transform:translate(-50%,-50%); }
+.graph-node button { display:block; width:100%; overflow-wrap:anywhere; padding:.45rem .7rem; color:var(--text); font:inherit; font-size:.85rem; background:color-mix(in srgb,var(--node-color,var(--bg)) 15%,var(--bg)); border:1px solid color-mix(in srgb,var(--node-color,var(--border)) 38%,var(--border)); border-radius:.45rem; cursor:pointer; }
 .graph-node button[aria-pressed="true"] { border-color:var(--accent); }
 .graph-node:hover,.graph-node:focus-within { z-index:2; }
 .preview { position:absolute; bottom:calc(100% + .45rem); left:50%; transform:translateX(-50%); display:none; width:max-content; max-width:12rem; overflow-wrap:anywhere; background:var(--bg); border:1px solid var(--border); border-radius:.4rem; padding:.4rem .65rem; font-size:.8rem; box-shadow:0 .35rem 1rem #0002; pointer-events:none; }
